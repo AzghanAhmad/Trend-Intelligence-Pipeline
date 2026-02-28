@@ -1,0 +1,153 @@
+======================================================================
+  TRENDSCOPE ANALYTICS — NLP TREND INTELLIGENCE REPORT
+======================================================================
+  Total Products Analyzed : 500
+  Vocabulary Size         : 2897
+  Average Description Len : 32.8 words (raw)
+======================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 1 ▸ TOP 30 UNIGRAMS (by frequency)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    1. ai                      196 occurrences  P=0.013967  ██████████████████████████████
+    2. build                   170 occurrences  P=0.012123  ██████████████████████████
+    3. agent                   118 occurrences  P=0.008437  ██████████████████
+    4. code                    114 occurrences  P=0.008153  █████████████████
+    5. tool                     82 occurrences  P=0.005884  ████████████
+    6. open                     81 occurrences  P=0.005814  ████████████
+    7. source                   73 occurrences  P=0.005246  ███████████
+    8. api                      67 occurrences  P=0.004821  ██████████
+    9. time                     62 occurrences  P=0.004467  █████████
+   10. claude                   59 occurrences  P=0.004254  █████████
+   11. real                     58 occurrences  P=0.004183  ████████
+   12. automate                 54 occurrences  P=0.003899  ████████
+   13. run                      53 occurrences  P=0.003828  ████████
+   14. hn                       52 occurrences  P=0.003758  ███████
+   15. model                    47 occurrences  P=0.003403  ███████
+   16. cli                      47 occurrences  P=0.003403  ███████
+   17. work                     47 occurrences  P=0.003403  ███████
+   18. use                      44 occurrences  P=0.003190  ██████
+   19. end                      42 occurrences  P=0.003049  ██████
+   20. github                   42 occurrences  P=0.003049  ██████
+   21. team                     42 occurrences  P=0.003049  ██████
+   22. want                     39 occurrences  P=0.002836  █████
+   23. workflow                 39 occurrences  P=0.002836  █████
+   24. serv                     39 occurrences  P=0.002836  █████
+   25. generate                 37 occurrences  P=0.002694  █████
+   26. file                     37 occurrences  P=0.002694  █████
+   27. task                     35 occurrences  P=0.002552  █████
+   28. analytic                 35 occurrences  P=0.002552  █████
+   29. database                 34 occurrences  P=0.002481  █████
+   30. app                      34 occurrences  P=0.002481  █████
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 2 ▸ TOP 20 BIGRAMS (by frequency)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    1. open source                            64 occurrences
+    2. ai agent                               44 occurrences
+    3. real time                              36 occurrences
+    4. claude code                            35 occurrences
+    5. hi hn                                  25 occurrences
+    6. cli tool                               21 occurrences
+    7. hey hn                                 18 occurrences
+    8. hn build                               16 occurrences
+    9. zero knowledge                         14 occurrences
+   10. api build                              13 occurrences
+   11. vector database                        13 occurrences
+   12. code review                            13 occurrences
+   13. ai power                               13 occurrences
+   14. small team                             13 occurrences
+   15. rest api                               13 occurrences
+   16. non technical                          13 occurrences
+   17. self host                              12 occurrences
+   18. end end                                12 occurrences
+   19. ci cd                                  12 occurrences
+   20. pipeline orchestrate                   12 occurrences
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 3 ▸ MOST COMMON TAGS / CATEGORIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  general                     161  ████████████████████████████████████████
+  ai                           75  ████████████████████████████████████████
+  cloud                        70  ████████████████████████████████████████
+  api                          50  ████████████████████████████████████████
+  platform                     48  ████████████████████████████████████████
+  developer                    47  ████████████████████████████████████████
+  saas                         47  ████████████████████████████████████████
+  automation                   47  ████████████████████████████████████████
+  open-source                  37  █████████████████████████████████████
+  tool                         34  ██████████████████████████████████
+  app                          31  ███████████████████████████████
+  cli                          31  ███████████████████████████████
+  web                          27  ███████████████████████████
+  database                     25  █████████████████████████
+  dashboard                    25  █████████████████████████
+  ml                           24  ████████████████████████
+  monitoring                   24  ████████████████████████
+  mobile                       24  ████████████████████████
+  python                       24  ████████████████████████
+  devops                       23  ███████████████████████
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 4 ▸ UNIGRAM PROBABILITIES (Top 20 with Laplace Smoothing)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Formula: P(w) = (count(w) + 1) / (total_tokens + vocab_size)
+
+  P(ai                  ) = 0.01396668  (count=196)
+  P(build               ) = 0.01212336  (count=170)
+  P(agent               ) = 0.00843672  (count=118)
+  P(code                ) = 0.00815314  (count=114)
+  P(tool                ) = 0.00588444  (count=82)
+  P(open                ) = 0.00581354  (count=81)
+  P(source              ) = 0.00524637  (count=73)
+  P(api                 ) = 0.00482099  (count=67)
+  P(time                ) = 0.00446650  (count=62)
+  P(claude              ) = 0.00425381  (count=59)
+  P(real                ) = 0.00418291  (count=58)
+  P(automate            ) = 0.00389933  (count=54)
+  P(run                 ) = 0.00382843  (count=53)
+  P(hn                  ) = 0.00375753  (count=52)
+  P(model               ) = 0.00340305  (count=47)
+  P(cli                 ) = 0.00340305  (count=47)
+  P(work                ) = 0.00340305  (count=47)
+  P(use                 ) = 0.00319036  (count=44)
+  P(end                 ) = 0.00304856  (count=42)
+  P(github              ) = 0.00304856  (count=42)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 5 ▸ PERPLEXITY ON 5 HELD-OUT DESCRIPTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Perplexity = exp(-1/N * Σ log P(wᵢ)) — lower is better
+  (Unigram LM with Laplace smoothing)
+
+  Product : PricingBot v12
+  Tokens  : [pricingbot v12 automate competitor pric intelligence tool] (7 tokens)
+  PP      : 637.6224
+
+  Product : DocuFlow v12
+  Tokens  : [docuflow v12 docu workflow automate ai extraction] (7 tokens)
+  PP      : 479.5540
+
+  Product : ChatOps CLI v12
+  Tokens  : [chatop cli v12 slack github integrate devop command...] (9 tokens)
+  PP      : 671.8542
+
+  Product : VectorDB Lite v12
+  Tokens  : [vectordb lite v12 lightweight vector database ai applicate] (8 tokens)
+  PP      : 599.3646
+
+  Product : RepoInsight v12
+  Tokens  : [repoinsight v12 github repository analytic code health scor] (8 tokens)
+  PP      : 566.6938
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SECTION 6 ▸ NEAR-DUPLICATE DETECTION (Minimum Edit Distance ≤ 3)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Algorithm: Levenshtein Distance (Wagner-Fischer DP)
+  Pairs checked: up to 150 product names
+
+  No near-duplicates found with threshold = 3.
+
+======================================================================
+  END OF REPORT — TrendScope Analytics NLP Pipeline v1.0
+======================================================================

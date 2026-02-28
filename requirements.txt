@@ -1,0 +1,18 @@
+# TrendScope NLP Pipeline — Requirements
+# Stage 1-5 use ONLY Python Standard Library (no NLP libs per instructor constraint)
+# Stage 6 (Airflow) and Stage 2 (DVC) require the following:
+
+# ─── Workflow Orchestration ───────────────────────────────────────────────────
+# Use 2.9.x+ for pendulum 3.x compatibility (Python 3.12; pendulum 2.x does not build on 3.12)
+apache-airflow==2.9.3
+
+# ─── Data Versioning ─────────────────────────────────────────────────────────
+dvc==3.38.1
+dvc-s3==3.1.0          # DagsHub uses S3-compatible storage
+pathspec<0.12           # DVC expects _DIR_MARK from pathspec.patterns.gitwildmatch (removed in 0.12+)
+
+# ─── Optional: DagsHub Python client (for authentication helper) ─────────────
+dagshub==0.3.25
+
+# ─── Standard Library modules used (no install needed, listed for clarity) ───
+# json, csv, re, unicodedata, urllib, time, logging, math, struct, os, sys, datetime
